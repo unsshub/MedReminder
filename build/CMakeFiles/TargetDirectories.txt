@@ -1,0 +1,5 @@
+/home/unss/medReminder/build/CMakeFiles/MedReminder.dir
+/home/unss/medReminder/build/CMakeFiles/edit_cache.dir
+/home/unss/medReminder/build/CMakeFiles/rebuild_cache.dir
+/home/unss/medReminder/build/CMakeFiles/MedReminder_autogen_timestamp_deps.dir
+/home/unss/medReminder/build/CMakeFiles/MedReminder_autogen.dir
